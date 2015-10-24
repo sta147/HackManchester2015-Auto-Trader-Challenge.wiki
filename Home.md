@@ -5,7 +5,7 @@ Welcome to the HackManchester2015-Auto-Trader-Challenge wiki!
   
 Crime fighting Super Hero assistant mobile app  
 
-Use  
+## Use  
 Super hero in need of crime to fight in Manchester using the phone app to tell them which direction to walk / run / fly to find the next hot spot of crime to fight.  
 Once the Super hero is happy that there is no more crime to fight in that area they can mark that area as clean and move on to next nearest high crime area to fight crime there.  
   
