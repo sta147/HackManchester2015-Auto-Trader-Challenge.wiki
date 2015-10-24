@@ -16,3 +16,6 @@ Once the Super hero is happy that there is no more crime to fight in that area t
 * Get crimes-street/all-crime data for location from police API
 * StealAPI sends 1 crime to phone
 * Phone app display crime data
+
+### possible extra functions
+Send next direction via SMS
