@@ -18,4 +18,5 @@ Once the Super hero is happy that there is no more crime to fight in that area t
 * Phone app display crime data
 
 ### possible extra functions
-Send next direction via SMS
+* Send next direction via SMS
+^ send directions to Pebble watch
